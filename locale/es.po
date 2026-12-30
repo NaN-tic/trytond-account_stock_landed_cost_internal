@@ -33,3 +33,7 @@ msgid ""
 msgstr ""
 "El albarán no puede usarse porque no tiene el campo \"tránsito\" "
 "\"%(shipment)s\""
+
+msgctxt "model:account.landed_cost-stock.shipment.internal,string:"
+msgid "Account Landed Cost - Stock Shipment Internal"
+msgstr "Coste de recepción de albarán interno"
