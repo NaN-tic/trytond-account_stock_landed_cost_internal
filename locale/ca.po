@@ -33,3 +33,7 @@ msgid ""
 msgstr ""
 "Aquest albarà no es pot utilitzar perquè no conté el camp \"trànsit\" "
 "\"%(shipment)s\""
+
+msgctxt "model:account.landed_cost-stock.shipment.internal,string:"
+msgid "Account Landed Cost - Stock Shipment Internal"
+msgstr "Cost de recepció de l’albarà intern"
